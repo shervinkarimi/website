@@ -121,8 +121,9 @@ function initPage() {
   // FitVids init
   fitvids();
 
-  // Follow menu drop down
-  $(".author__urls-wrapper button").on("click", function () {
+  // Follow menu drop down. initPage runs more than once (ready + every turbo:load) and the
+  // sidebar persists between pages, so drop the previous handler to avoid toggling twice.
+  $(".author__urls-wrapper button").off("click.follow").on("click.follow", function () {
     $(".author__urls").fadeToggle("fast", function () { });
     $(".author__urls-wrapper button").toggleClass("open");
   });

@@ -14,5 +14,8 @@ main:
   - title: "Open Source"
     url: /opensource/    
     
+  - title: "Teaching"
+    url: /teaching/
+
   - title: "CV"
     url: /cv/

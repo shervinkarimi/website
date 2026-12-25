@@ -24,6 +24,14 @@
     });
   }
   document.addEventListener('turbo:load', updateActiveTab);
+
+  /* Referme le menu déroulant (petits écrans) une fois la nouvelle page affichée */
+  document.addEventListener('turbo:load', function () {
+    var button = document.querySelector('#site-nav button');
+    var hiddenLinks = document.querySelector('#site-nav .hidden-links');
+    if (button) button.classList.remove('close');
+    if (hiddenLinks) hiddenLinks.classList.add('hidden');
+  });
 </script>
 
 {% include analytics.html %}
