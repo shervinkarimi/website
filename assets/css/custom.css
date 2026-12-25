@@ -270,9 +270,9 @@ strong {
 /* Titres de sections */
 .sec-tab { --sec: #0086a3; }
 .sec-grey { --sec: #6b5f5a; }
-.archive h2.sec-tab { margin: 0 0 1em; padding: 0; border: 0; border-bottom: 3px solid var(--sec); font-size: 1.2em; line-height: 1.15; letter-spacing: normal; }
-.sec-tab span { display: inline-flex; align-items: center; gap: 10px; padding: 11px 20px 10px 16px; border-radius: 12px 12px 0 0; background: var(--sec); color: #fff; }
-.sec-tab svg { flex: none; }
+.archive h2.sec-tab { margin: 0 0 1em; padding: 0; border: 0; border-bottom: 2px solid var(--sec); font-size: 1em; line-height: 1.15; letter-spacing: normal; }
+.sec-tab span { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px 6px 11px; border-radius: 9px 9px 0 0; background: var(--sec); color: #fff; }
+.sec-tab svg { flex: none; width: 18px; height: 18px; }
 
 /* Page Research : une petite feuille devant chaque papier */
 .paper-entry { --ref: #0086a3; position: relative; margin-bottom: 1.6em; padding-left: 36px; }
