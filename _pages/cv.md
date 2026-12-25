@@ -12,7 +12,7 @@ You can find my full CV <a href="{{ site.baseurl }}/files/CV.pdf" target="_blank
 
 <div class="cv-section">
 
-<h2>Positions</h2>
+<h2 class="sec-tab"><span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></svg>Positions</span></h2>
 
 <h3>Academic</h3>
 
@@ -79,8 +79,8 @@ You can find my full CV <a href="{{ site.baseurl }}/files/CV.pdf" target="_blank
 
 
 
-<div style="margin-top: 4em;"></div>
-<h2>Education</h2>
+<div style="margin-top: 3em;"></div>
+<h2 class="sec-tab"><span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 9L12 4 2 9l10 5z"/><path d="M6 11.5V17c3 2.5 9 2.5 12 0v-5.5M22 9v6"/></svg>Education</span></h2>
 
 <div class="cv-entry">
   <span class="cv-year">2021–2025</span>

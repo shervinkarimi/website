@@ -227,3 +227,55 @@ strong {
 .archive > h2:first-of-type {
   margin-top: 0.5em;
 }
+
+/* ===== Page Teaching : cartes reprises du site de TD ===== */
+.td-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 1.5em; }
+.td-cards > p { margin: 0; }
+.td-card { display: flex; flex-direction: column; justify-content: space-between; gap: 14px; padding: 16px 18px; border: 1px solid #ecd5cc; border-radius: 14px; background: #fff; color: #1a1817; font-size: 14px; line-height: 1.4; }
+.td-on { border-color: #0086a3; }
+.td-demo { border-color: #d6d0cd; background: #f3f0ef; }
+.td-off { border-style: dashed; background: transparent; color: #6b5f5a; }
+.td-head { display: flex; align-items: center; gap: 14px; }
+.td-head strong { font-size: 17px; line-height: 1.25; }
+.td-picto { display: grid; flex: none; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: #fde6de; color: #0086a3; }
+.td-demo .td-picto { background: #fff; color: #b8124a; }
+.td-off .td-picto { color: #6b5f5a; }
+.td-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 34px; }
+.td-count { color: #6b5f5a; }
+.td-btn { padding: 6px 16px; border: 1px solid #0086a3; border-radius: 9px; background: #0086a3; color: #fff !important; font-weight: 600; }
+.td-btn:hover { background: #00718a; }
+.td-demo .td-btn { border-color: #b8124a; background: transparent; color: #b8124a !important; }
+.td-demo .td-btn:hover { background: #fff; }
+@media (max-width: 700px) { .td-cards { grid-template-columns: 1fr; } }
+
+/* Références : un picto par thème, une petite tranche de livre par ouvrage */
+.ref-group { --ref: #6b5f5a; --ref-soft: #efecea; display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 0 18px; margin-top: 1.8em; }
+.ref-picto { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 12px; background: var(--ref); color: #fff; }
+.ref-group h3 { margin: 0; font-size: 1.05em; line-height: 1.3; }
+.ref-group p { margin: 0.15em 0 0.9em; font-size: 0.92em; line-height: 1.45; }
+.ref-group ul { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.ref-group li { position: relative; margin: 0; padding-left: 26px; font-size: 0.92em; line-height: 1.4; }
+.ref-group li::before { content: ""; position: absolute; top: 3px; bottom: 3px; left: 2px; width: 12px; border-radius: 2px; background: linear-gradient(var(--ref) 0 18%, var(--ref-soft) 18% 26%, var(--ref) 26% 74%, var(--ref-soft) 74% 82%, var(--ref) 82%); }
+.ref-group li.ref-training::before { top: 4px; bottom: auto; height: 14px; border-radius: 0; background: var(--ref); clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.ref-type { display: inline-block; margin-left: 4px; padding: 1px 8px; border: 1px solid var(--ref); border-radius: 999px; color: var(--ref); font-size: 0.75rem; font-weight: 600; line-height: 1.4; vertical-align: 1px; }
+.ref-group li strong, .ref-group li span { display: block; }
+.ref-group li span { color: #6b7378; font-size: 0.93em; }
+
+/* Exemples grisés : à retirer quand les slides seront ajoutés */
+.teaching-courses li { color: #7a8288; }
+
+/* Nom de l'employeur sur deux lignes au lieu d'être coupé (colonne de gauche) */
+@media (min-width: 925px) { .author__urls li.author__desktop { white-space: normal; padding-left: 1.65em; text-indent: -1.65em; line-height: 1.4; } .author__urls li.author__desktop i { text-indent: 0; } }
+
+/* Titres de sections */
+.sec-tab { --sec: #0086a3; }
+.sec-grey { --sec: #6b5f5a; }
+.archive h2.sec-tab { margin: 0 0 1em; padding: 0; border: 0; border-bottom: 3px solid var(--sec); font-size: 1.2em; line-height: 1.15; letter-spacing: normal; }
+.sec-tab span { display: inline-flex; align-items: center; gap: 10px; padding: 11px 20px 10px 16px; border-radius: 12px 12px 0 0; background: var(--sec); color: #fff; }
+.sec-tab svg { flex: none; }
+
+/* Page Research : une petite feuille devant chaque papier */
+.paper-entry { --ref: #0086a3; position: relative; margin-bottom: 1.6em; padding-left: 36px; }
+.paper-wip { --ref: #6b5f5a; }
+.paper-entry::before { content: ""; position: absolute; top: 4px; left: 0; width: 20px; height: 26px; border-radius: 2px; background: linear-gradient(#fff, #fff) 4px 12px / 12px 2px no-repeat, linear-gradient(#fff, #fff) 4px 17px / 8px 2px no-repeat, var(--ref); clip-path: polygon(0 0, 65% 0, 100% 27%, 100% 100%, 0 100%); }
+.paper-abstract { margin: -0.9em 0 1.8em 36px; }
