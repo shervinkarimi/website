@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: ""
+title: "Open Source"
 permalink: /opensource/
 author_profile: true
 ---

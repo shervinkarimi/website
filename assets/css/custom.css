@@ -289,6 +289,27 @@ strong {
 .sans-profil .archive,
 .sans-profil .page { float: none; width: auto; max-width: 880px; margin-left: auto; margin-right: auto; padding-left: 0; padding-right: 0; }
 
+/* Titre de chaque page, comme le nom sur l'accueil */
+.archive .page__title { margin: 0 0 26px; color: #22282b; font-size: 40px; line-height: 1.05; letter-spacing: -0.025em; }
+.archive > .page__title ~ h2:first-of-type { margin-top: 0; }
+.page-author { display: flex; align-items: center; min-height: 32px; margin: -22px 0 18px; font-size: 15px; line-height: 1.5; }
+.page-author a { color: #7a8488; }
+.page-author a:hover { color: var(--blue-hover); }
+.page-author__home i { margin-right: 7px; font-size: 14px; }
+@media (max-width: 700px) { .archive .page__title { font-size: 36px; } }
+
+/* ===== Téléphones : toutes les pages sur une ligne, sans menu déroulant ===== */
+.phone-nav { display: none; }
+@media (max-width: 600px) {
+  .masthead__inner-wrap { padding: 4px 16px 0; }
+  .greedy-nav { display: none; }
+  .phone-nav { display: block; }
+  .phone-nav ul { display: flex; justify-content: space-between; }
+  .phone-nav .masthead__menu-item a { padding: 12px 0 11px; border-bottom: 3px solid transparent; color: #494e52; font-size: 14.5px; line-height: 1.5; white-space: nowrap; }
+  .phone-nav .selected a { border-color: var(--blue); color: #22282b; font-weight: 700; }
+}
+@media (max-width: 350px) { .phone-nav .masthead__menu-item a { font-size: 13px; } }
+
 /* ===== Accueil : photo et liens à gauche, présentation à droite ===== */
 .home { --ink: #22282b; --soft: #5d6568; display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 56px; align-items: start; padding: 0 0 40px; color: var(--ink); font-size: 17px; line-height: 1.6; }
 .home p { margin: 0; font-size: inherit; }
