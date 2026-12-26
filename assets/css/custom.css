@@ -305,10 +305,15 @@ strong {
   .greedy-nav { display: none; }
   .phone-nav { display: block; }
   .phone-nav ul { display: flex; justify-content: space-between; }
-  .phone-nav .masthead__menu-item a { padding: 12px 0 11px; border-bottom: 3px solid transparent; color: #494e52; font-size: 14.5px; line-height: 1.5; white-space: nowrap; }
-  .phone-nav .selected a { border-color: var(--blue); color: #22282b; font-weight: 700; }
+  .phone-nav .masthead__menu-item a { padding: 12px 0 11px; border-bottom: 3px solid transparent; font-size: 16px; line-height: 1.5; white-space: nowrap; }
+  /* Couleurs fixes : sur un écran tactile, le survol reste « collé » à l'onglet touché */
+  .phone-nav .masthead__menu-item a,
+  .phone-nav .masthead__menu-item a:hover { color: #494e52 !important; }
+  .phone-nav .masthead__menu-item.selected a,
+  .phone-nav .masthead__menu-item.selected a:hover { border-color: var(--blue); color: #22282b !important; font-weight: 700; }
 }
-@media (max-width: 350px) { .phone-nav .masthead__menu-item a { font-size: 13px; } }
+@media (max-width: 374px) { .phone-nav .masthead__menu-item a { font-size: 15px; } }
+@media (max-width: 350px) { .phone-nav .masthead__menu-item a { font-size: 13.5px; } }
 
 /* ===== Accueil : photo et liens à gauche, présentation à droite ===== */
 .home { --ink: #22282b; --soft: #5d6568; display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 56px; align-items: start; padding: 0 0 40px; color: var(--ink); font-size: 17px; line-height: 1.6; }
