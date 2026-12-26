@@ -200,6 +200,8 @@ strong {
   animation: none !important;
 }
 /* Enlève le carré bleu de focus sur les onglets cliqués à la souris */
+/* Enlève le carré bleu qu'Android affiche un instant sur l'onglet touché */
+.masthead a { -webkit-tap-highlight-color: transparent; }
 .masthead__menu-item a:focus:not(:focus-visible) {
   outline: none !important;
   box-shadow: none !important;
@@ -234,24 +236,30 @@ strong {
 }
 
 /* ===== Page Teaching : cartes reprises du site de TD ===== */
-.td-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 1.5em; }
+.td-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 1.5em; }
 .td-cards > p { margin: 0; }
-.td-card { display: flex; flex-direction: column; justify-content: space-between; gap: 14px; padding: 16px 18px; border: 1px solid #ecd5cc; border-radius: 14px; background: #fff; color: #1a1817; font-size: 14px; line-height: 1.4; }
-.td-on { border-color: var(--blue); }
-.td-demo { border-color: #d6d0cd; background: #f3f0ef; }
+.td-card { display: flex; flex-direction: column; justify-content: space-between; gap: 14px; padding: 16px; border: 1px solid #ecd5cc; border-radius: 14px; background: #fff; color: #1a1817; font-size: 14px; line-height: 1.4; }
+.td-on,
+.td-demo { border-color: var(--blue); }
 .td-off { border-style: dashed; background: transparent; color: #6b5f5a; }
-.td-head { display: flex; align-items: center; gap: 14px; }
+.td-head { display: flex; align-items: center; gap: 12px; }
 .td-head strong { font-size: 17px; line-height: 1.25; }
 .td-picto { display: grid; flex: none; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: #fde6de; color: var(--blue); }
-.td-demo .td-picto { background: #fff; color: #b8124a; }
 .td-off .td-picto { color: #6b5f5a; }
 .td-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 34px; }
-.td-count { color: #6b5f5a; }
-.td-btn { padding: 6px 16px; border: 1px solid var(--blue); border-radius: 9px; background: var(--blue); color: #fff !important; font-weight: 600; }
+.td-count { color: #6b5f5a; font-size: 13px; }
+.td-btn { padding: 6px 14px; border: 1px solid var(--blue); border-radius: 9px; background: var(--blue); color: #fff !important; font-weight: 600; }
 .td-btn:hover { background: #00718a; color: #fff !important; }
-.td-demo .td-btn { border-color: #b8124a; background: transparent; color: #b8124a !important; }
-.td-demo .td-btn:hover { background: #fff; color: #b8124a !important; }
-@media (max-width: 700px) { .td-cards { grid-template-columns: 1fr; } }
+/* Tablettes et téléphones : deux par ligne ; sur téléphone, contenu empilé dans chaque carte */
+@media (max-width: 900px) { .td-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 700px) {
+  .td-cards { gap: 12px; }
+  .td-card { padding: 14px; font-size: 13.5px; }
+  .td-head,
+  .td-foot { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .td-head strong { font-size: 16px; }
+  .td-btn { align-self: stretch; padding: 7px 8px; text-align: center; }
+}
 
 /* Références : une petite tranche de livre par ouvrage */
 .ref-group { --ref: #6b5f5a; --ref-soft: #efecea; margin-top: 1.8em; }
