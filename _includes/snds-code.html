@@ -1,0 +1,23 @@
+{% comment %}
+  One extraction code, read live from GitHub by the script in snds-tabs.html:
+  a new version pushed there shows up here without touching this site.
+  Parameters: path (file in the snds_extraction repository), about, table, language, output.
+{% endcomment %}
+{% assign repo = "shervinkarimi/snds_extraction" %}
+{% assign file = include.path | split: "/" | last %}
+{% capture github %}https://github.com/{{ repo }}/blob/main/{{ include.path }}{% endcapture %}
+<div class="snds-about"><p>{{ include.about }}</p></div>
+<div class="snds-bar">
+  <p class="snds-file"><span><i class="fas fa-file-code" aria-hidden="true"></i> File</span><strong>{{ file }}</strong></p>
+  <dl>
+    <div><dt>Table</dt><dd>{{ include.table }}</dd></div>
+    <div><dt>Language</dt><dd>{{ include.language }}</dd></div>
+    <div><dt>Output</dt><dd>{{ include.output }}</dd></div>
+  </dl>
+  <div class="snds-actions">
+    <button type="button" class="snds-copy" title="Copy" aria-label="Copy the code" disabled><i class="far fa-copy" aria-hidden="true"></i></button>
+    <button type="button" class="snds-download" title="Download" aria-label="Download the file" disabled><i class="fas fa-download" aria-hidden="true"></i></button>
+    <a href="{{ github }}" target="_blank" title="View on GitHub" aria-label="View on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+  </div>
+</div>
+<pre class="snds-code" tabindex="0" data-src="https://raw.githubusercontent.com/{{ repo }}/main/{{ include.path }}"><a href="{{ github }}" target="_blank">View the code on GitHub</a></pre>

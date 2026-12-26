@@ -1,0 +1,106 @@
+{% comment %}
+  Extraction code from the SNDS, one tab per extraction.
+  To add a code: replace the "available soon" line of its panel with an
+  include of snds-code.html, as in "Physician visits".
+{% endcomment %}
+<div class="snds">
+  <div class="snds-tabs" role="tablist" aria-label="Extraction code">
+    <button type="button" role="tab" id="snds-tab-1" aria-controls="snds-1" aria-selected="true"><span data-text="Physician visits">Physician visits</span> <small>DCIR</small></button>
+    <button type="button" role="tab" id="snds-tab-2" aria-controls="snds-2" aria-selected="false" tabindex="-1"><span data-text="Hospitalizations">Hospitalizations</span> <small>MCO</small></button>
+    <button type="button" role="tab" id="snds-tab-3" aria-controls="snds-3" aria-selected="false" tabindex="-1"><span data-text="Hospitalization-at-home">Hospitalization-at-home</span> <small>HAD</small></button>
+    <button type="button" role="tab" id="snds-tab-4" aria-controls="snds-4" aria-selected="false" tabindex="-1"><span data-text="Emergency department visits">Emergency department visits</span> <small>MCO</small></button>
+  </div>
+
+  <div role="tabpanel" id="snds-1" aria-labelledby="snds-tab-1">
+    {% include snds-code.html
+       path="dcir/dcir_consult_gp.sas"
+       about="Counts GP consultations per physician and month of care, from the reimbursement claims."
+       table="ER_PRS_F" language="SAS, Oracle SQL" output="Physician × month" %}
+  </div>
+
+  <div role="tabpanel" id="snds-2" aria-labelledby="snds-tab-2" hidden><p class="snds-soon">Extraction code will be available soon.</p></div>
+  <div role="tabpanel" id="snds-3" aria-labelledby="snds-tab-3" hidden><p class="snds-soon">Extraction code will be available soon.</p></div>
+  <div role="tabpanel" id="snds-4" aria-labelledby="snds-tab-4" hidden><p class="snds-soon">Extraction code will be available soon.</p></div>
+</div>
+
+<script>
+(function () {
+  var box = document.querySelector('.snds');
+  var tabs = Array.prototype.slice.call(box.querySelectorAll('[role=tab]'));
+
+  function show(tab) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+    tab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  }
+
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { show(tab); });
+    tab.addEventListener('keydown', function (e) {
+      var step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!step) return;
+      e.preventDefault();
+      var next = tabs[(i + step + tabs.length) % tabs.length];
+      show(next);
+      next.focus();
+    });
+  });
+
+  function codeOf(button) {
+    return button.closest('[role=tabpanel]').querySelector('.snds-code').textContent;
+  }
+
+  /* Comments in grey, SAS and SQL keywords in blue */
+  var tokens = /(\/\*[\s\S]*?\*\/)|(%[a-z_]+|\b(?:proc|data|set|run|quit|delete|create|table|as|select|from|where|and|or|not|in|between|group|by|sum|case|when|then|else|end|inner|left|join|on|connection|to|oracle|disconnect|options|libname)\b)/gi;
+
+  function colour(pre, code) {
+    var last = 0;
+    pre.textContent = '';
+    code.replace(tokens, function (text, comment, keyword, at) {
+      pre.append(code.slice(last, at));
+      var span = document.createElement('span');
+      span.className = comment ? 'snds-comment' : 'snds-keyword';
+      span.textContent = text;
+      pre.append(span);
+      last = at + text.length;
+    });
+    pre.append(code.slice(last));
+  }
+
+  box.querySelectorAll('.snds-code').forEach(function (pre) {
+    fetch(pre.dataset.src).then(function (answer) {
+      if (!answer.ok) throw new Error(answer.status);
+      return answer.text();
+    }).then(function (code) {
+      colour(pre, code);
+      pre.closest('[role=tabpanel]').querySelectorAll('button').forEach(function (button) { button.disabled = false; });
+    }).catch(function () { /* the link to GitHub stays in place */ });
+  });
+
+  box.querySelectorAll('.snds-copy').forEach(function (button) {
+    var icon = button.querySelector('i');
+    button.addEventListener('click', function () {
+      navigator.clipboard.writeText(codeOf(button)).then(
+        function () { icon.className = 'fas fa-check'; button.title = 'Copied'; },
+        function () { icon.className = 'fas fa-xmark'; button.title = 'Copy failed'; }
+      ).then(function () {
+        setTimeout(function () { icon.className = 'far fa-copy'; button.title = 'Copy'; }, 1500);
+      });
+    });
+  });
+
+  box.querySelectorAll('.snds-download').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var link = document.createElement('a');
+      link.href = URL.createObjectURL(new Blob([codeOf(button)], { type: 'text/plain' }));
+      link.download = button.closest('.snds-bar').querySelector('.snds-file strong').textContent;
+      link.click();
+      setTimeout(function () { URL.revokeObjectURL(link.href); }, 1000);
+    });
+  });
+})();
+</script>
