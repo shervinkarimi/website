@@ -8,8 +8,8 @@ author_profile: true
 {% include base_path %}
 
 <div class="cv-full">
-  <p>You can find my full CV here:</p>
-  <a href="{{ site.baseurl }}/files/CV.pdf" download="CV_Shervin_Karimi.pdf" aria-label="Download my full CV (PDF)"><i class="fas fa-download" aria-hidden="true"></i>CV</a>
+  <p>You can find my <strong>full CV</strong> here:</p>
+  <a href="{{ site.baseurl }}/files/CV.pdf" download="CV_Shervin_Karimi.pdf" aria-label="Download my full CV (PDF)"><i class="fas fa-download" aria-hidden="true"></i></a>
 </div>
 
 
