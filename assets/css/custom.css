@@ -328,6 +328,30 @@ body { padding-top: 65px !important; }
 @media (max-width: 374px) { .phone-nav .masthead__menu-item a { font-size: 15px; } }
 @media (max-width: 350px) { .phone-nav .masthead__menu-item a { font-size: 13.5px; } }
 
+/* ===== Changement d'onglet : le trait et la page glissent (assets/js/page-slide.js) ===== */
+.greedy-nav,
+.phone-nav { position: relative; }
+.tab-line { position: absolute; z-index: 2; height: 2px; background: var(--global-text-color); pointer-events: none; }
+.phone-nav .tab-line { height: 3px; background: var(--blue); }
+.tab-line.gliding { transition: left 0.38s cubic-bezier(0.3, 0.7, 0.2, 1), width 0.38s cubic-bezier(0.3, 0.7, 0.2, 1); }
+/* Le trait glissant remplace celui de l'onglet et celui du survol ; sans transition, sa largeur est mesurée juste */
+.has-glide .visible-links .masthead__menu-item.selected a,
+.has-glide .phone-nav .masthead__menu-item.selected a { border-color: transparent !important; }
+.has-glide .visible-links .selected a::before { display: none; }
+.has-glide .masthead__menu-item a { transition: none; }
+/* Le fondu d'arrivée ne sert plus qu'à la première page ouverte */
+.page-changed .page,
+.page-changed .archive { animation: none !important; }
+/* Rien ne doit dépasser de l'écran pendant le mouvement : sinon les téléphones élargissent toute la page.
+   Il faut la règle sur les deux : seule sur body, elle s'appliquerait à la fenêtre et ne couperait rien. */
+.page-sliding,
+.page-sliding body { overflow-x: clip; }
+.page-leaving { position: fixed; z-index: 1; inset: 0; overflow: hidden; pointer-events: none; }
+.page-leaving > div { position: absolute; left: 0; width: 100%; animation: page-leave 0.48s cubic-bezier(0.3, 0.7, 0.2, 1) both; }
+#main.page-entering { animation: page-enter 0.48s cubic-bezier(0.3, 0.7, 0.2, 1) both !important; }
+@keyframes page-leave { to { transform: translateX(calc(var(--slide) * -100vw)); } }
+@keyframes page-enter { from { transform: translateX(calc(var(--slide) * 100vw)); } }
+
 /* ===== Accueil : photo et liens à gauche, présentation à droite ===== */
 .home { --ink: #22282b; --soft: #5d6568; display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 56px; align-items: start; padding: 0 0 40px; color: var(--ink); font-size: 17px; line-height: 1.6; }
 .home p { margin: 0; font-size: inherit; }
