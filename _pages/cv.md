@@ -7,7 +7,10 @@ author_profile: true
 
 {% include base_path %}
 
-You can find my full CV <a href="{{ site.baseurl }}/files/CV.pdf" target="_blank">here</a>.
+<div class="cv-full">
+  <p>You can find my full CV here:</p>
+  <a href="{{ site.baseurl }}/files/CV.pdf" download="CV_Shervin_Karimi.pdf" aria-label="Download my full CV (PDF)"><i class="fas fa-download" aria-hidden="true"></i>CV</a>
+</div>
 
 
 <div class="cv-section">
@@ -91,7 +94,7 @@ You can find my full CV <a href="{{ site.baseurl }}/files/CV.pdf" target="_blank
       <strong>Title</strong>: <a href="https://theses.hal.science/tel-05521163/file/Karimi_Shervin.pdf" target="_blank" class="author-link">"Four essays on ownership structure and organizational behavior"</a><br>
       <strong>Chair</strong>: <a href="https://www.josselinthuilliez.com/" target="_blank" class="author-link">J. Thuilliez</a><br>
       <strong>Referees</strong>: <a href="https://sites.google.com/view/gabrielburdin" target="_blank" class="author-link">G. Burdin</a>, <a href="https://sites.google.com/site/francoischarleswolff" target="_blank" class="author-link">F.-C. Wolff</a><br>
-      <strong>Committee</strong>: <a href="https://perso.uclouvain.be/anais.perilleux/" target="_blank" class="author-link">A. Perilleux</a>, <a href="https://pro.institut-agro-rennes-angers.fr/fr/damien-rousseliere" target="_blank" class="author-link">D. Roussilière</a><br>
+      <strong>Committee</strong>: <a href="https://perso.uclouvain.be/anais.perilleux/" target="_blank" class="author-link">A. Perilleux</a>, <a href="https://pro.institut-agro-rennes-angers.fr/fr/damien-rousseliere" target="_blank" class="author-link">D. Rousselière</a><br>
       <strong>Supervisors</strong>: <a href="https://sites.google.com/site/corneebzh/" target="_blank" class="author-link">S. Cornée</a>, <a href="https://sites.google.com/site/thelenveronique/" target="_blank" class="author-link">V. Thelen</a>
     </div>
   </div>
