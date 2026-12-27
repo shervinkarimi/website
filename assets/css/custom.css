@@ -457,7 +457,8 @@ body { padding-top: 65px !important; }
 .snds-keyword { color: #00718a; font-weight: 700; }
 .snds-comment { color: #5f7278; }
 
-/* ===== Page CV : phrase et picto de téléchargement du CV complet ===== */
-.cv-full { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin-bottom: 2.2em; }
+/* ===== Page CV : phrase et bouton de téléchargement du CV complet ===== */
+.cv-full { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 2.2em; }
 .cv-full p { margin: 0; }
-.cv-full a { padding: 6px 8px; font-size: 20px; line-height: 1; }
+.cv-full a { padding: 8px 13px; border-radius: 9px; background: var(--blue); color: #fff; font-size: 15px; line-height: 1; }
+.cv-full a:hover { background: var(--blue-hover); color: #fff !important; }
