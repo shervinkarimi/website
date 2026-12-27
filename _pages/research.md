@@ -49,6 +49,16 @@ author_profile: true
 
 
 <div class="paper-entry paper-wip">
+<strong>The Redistributive Effects of e-Consultations</strong>
+<div class="paper-meta">S. Karimi, <a href="https://sites.google.com/view/mathieu-lambotte" target="_blank" class="author-link">M. Lambotte</a><br>
+<a href="javascript:void(0)" onclick="var d=document.getElementById('abs_tlxp');d.style.display=d.style.display==='none'?'block':'none';">Short abstract</a> 
+</div>
+</div>
+
+<div id="abs_tlxp" class="paper-abstract" style="display:none">This paper provides novel evidence on the effects of physician-to-physician e-consultations on access to care and mortality. The analysis exploits the staggered adoption of e-consultations by physicians to evaluate their effects on healthcare providers and patients.</div>
+
+
+<div class="paper-entry paper-wip">
 <strong>The Impact of Emergency Call Centers: Evidence from France</strong>
 <div class="paper-meta">S. Karimi, <a href="https://www.irdes.fr/recherche/equipe/mousques-julien.html" target="_blank" class="author-link">J. Mousquès</a>, <a href="https://www.parisschoolofeconomics.eu/personnes/thomas-pelloquin/" target="_blank" class="author-link">T. Pelloquin</a>, <a href="https://www.ehesp.fr/annuaire/enseignement-recherche/nicolas-sirven/" target="_blank" class="author-link">N. Sirven</a><br>
 <a href="javascript:void(0)" onclick="var d=document.getElementById('abs_sas');d.style.display=d.style.display==='none'?'block':'none';">Short abstract</a> 
@@ -66,17 +76,6 @@ author_profile: true
 </div>
 
 <div id="abs_had" class="paper-abstract" style="display:none">Hospital-at-Home has emerged as one of the major innovations in healthcare delivery over the past decade. This paper evaluates, for the first time, the causal impact of Hospital-at-Home on healthcare costs and patient health outcomes.</div>
-
-
-<div class="paper-entry paper-wip">
-<strong>Access to Care and Avoidable Consultations: The Redistributive Effects of e-Consultations</strong>
-<div class="paper-meta">S. Karimi, <a href="https://sites.google.com/view/mathieu-lambotte" target="_blank" class="author-link">M. Lambotte</a><br>
-<a href="javascript:void(0)" onclick="var d=document.getElementById('abs_tlxp');d.style.display=d.style.display==='none'?'block':'none';">Short abstract</a> 
-</div>
-</div>
-
-<div id="abs_tlxp" class="paper-abstract" style="display:none">This paper provides novel evidence on the effects of physician-to-physician e-consultations on access to care and mortality. The analysis exploits the staggered adoption of e-consultations by physicians to evaluate their effects on healthcare providers and patients.</div>
-
 
 
 <div class="paper-entry paper-wip">
