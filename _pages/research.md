@@ -33,35 +33,18 @@ author_profile: true
 
 
 <div class="paper-entry">
-<strong>A Non-Profit Discount? Wage Gap Analysis and Monetary Motives of Non-Profit and For-Profit Employees</strong>
-<div class="paper-meta">S. Karimi<br>
-<a href="javascript:void(0)" onclick="var d=document.getElementById('abs1');d.style.display=d.style.display==='none'?'block':'none';">Abstract</a> | <span style="color:#aaa">Draft available upon request</span>
+<strong>Emergency Department Gatekeeping</strong>
+<div class="paper-meta">S. Karimi, <a href="https://www.irdes.fr/recherche/equipe/mousques-julien.html" target="_blank" class="author-link">J. Mousquès</a>, <a href="https://www.parisschoolofeconomics.eu/personnes/thomas-pelloquin/" target="_blank" class="author-link">T. Pelloquin</a>, <a href="https://www.ehesp.fr/annuaire/enseignement-recherche/nicolas-sirven/" target="_blank" class="author-link">N. Sirven</a><br>
+<a href="javascript:void(0)" onclick="var d=document.getElementById('abs_visb_hand');d.style.display=d.style.display==='none'?'block':'none';">Abstract</a> | <span style="color:#aaa">Draft available upon request</span>
 </div>
 </div>
 
-<div id="abs1" class="paper-abstract" style="display:none">This paper investigates the hourly wage gap between non-profit and for-profit employees. Leveraging employee mobility in the French labor market, the analysis estimates a two-way fixed effects model with worker and establishment fixed effects. A decomposition of the gap using these fixed effects reveals that the lower wage rates observed for non-profit employees are almost entirely driven by differences in the composition of employees across industries. Within industries, the wage premiums of non-profit and for-profit establishments do not differ on average, although the gap is sensitive to labor market conditions, market structure, and industry type. The paper further examines employees' motivations for switching organizational type, providing event study estimates. Employees moving from non-profit to for-profit organizations experience a sharp increase in earnings, suggesting monetary motives. In contrast, those moving in the opposite direction experience a drop in earnings, primarily among employees who face difficulties finding new jobs, indicating re-employment motives in joining non-profit establishments. These variations in earnings are largely driven by industry transitions and movement along the establishment ladder, suggesting that ownership structure plays a limited role in explaining the observed changes in wages.</div>
-
-
-
-
-
+<div id="abs_visb_hand" class="paper-abstract" style="display:none">We provide novel evidence on the impact of emergency department gatekeeping on hospitals, community care and patients. We leverage a unique natural experiment: a mandatory triage policy in a French region. Combining exceptionally rich administrative data with a difference-in-differences design, we find that gatekeeping reduces emergency department visits by 13.8 percent, driven primarily by low-severity patients. The decline is largest among patients facing lower relative costs of ED care and those more likely to misassess the urgency of their condition. The reform also increases the time spent in the ED by high-severity patients, while reducing the total number of hospital nights following an ED visit across all patients. These findings suggest improved quality of care in EDs. The effect on community physicians is negligible, as redirected patients account for only a small share of their overall activity. We rationalize these results with a model in which excess ED use comes from limited primary care access and patients overestimating their symptoms. Regulation filters out unnecessary visits and can raise ED use among patients assessed as high-severity.</div>
 
 
 <div style="margin-top: 3em;"></div>
 
 <h2 class="sec-tab sec-grey"><span>Work in Progress</span></h2>
-
-
-
-<div class="paper-entry paper-wip">
-<strong>The Visible Hand of Emergency Care</strong>
-<div class="paper-meta">S. Karimi, <a href="https://www.irdes.fr/recherche/equipe/mousques-julien.html" target="_blank" class="author-link">J. Mousquès</a>, <a href="https://www.parisschoolofeconomics.eu/personnes/thomas-pelloquin/" target="_blank" class="author-link">T. Pelloquin</a>, <a href="https://www.ehesp.fr/annuaire/enseignement-recherche/nicolas-sirven/" target="_blank" class="author-link">N. Sirven</a><br>
-<a href="javascript:void(0)" onclick="var d=document.getElementById('abs_visb_hand');d.style.display=d.style.display==='none'?'block':'none';">Short abstract</a> 
-</div>
-</div>
-
-<div id="abs_visb_hand" class="paper-abstract" style="display:none">We provide novel evidence on the impact of emergency department gatekeeping on hospitals and patients by leveraging a unique natural experiment: a mandatory triage policy in a French region.</div>
-
 
 
 
@@ -118,3 +101,17 @@ author_profile: true
 <div id="abs_own_abs" class="paper-abstract" style="display:none">We document the absenteeism gap between non-profit and for-profit employees.</div>
 -->
 
+
+<div style="margin-top: 3em;"></div>
+
+<h2 class="sec-tab sec-dormant"><span>Dormant Papers</span></h2>
+
+
+<div class="paper-entry paper-dormant">
+<strong>A Non-Profit Discount? Wage Gap Analysis and Monetary Motives of Non-Profit and For-Profit Employees</strong>
+<div class="paper-meta">S. Karimi<br>
+<a href="javascript:void(0)" onclick="var d=document.getElementById('abs1');d.style.display=d.style.display==='none'?'block':'none';">Abstract</a> | <span style="color:#aaa">Draft available upon request</span>
+</div>
+</div>
+
+<div id="abs1" class="paper-abstract" style="display:none">This paper investigates the hourly wage gap between non-profit and for-profit employees. Leveraging employee mobility in the French labor market, the analysis estimates a two-way fixed effects model with worker and establishment fixed effects. A decomposition of the gap using these fixed effects reveals that the lower wage rates observed for non-profit employees are almost entirely driven by differences in the composition of employees across industries. Within industries, the wage premiums of non-profit and for-profit establishments do not differ on average, although the gap is sensitive to labor market conditions, market structure, and industry type. The paper further examines employees' motivations for switching organizational type, providing event study estimates. Employees moving from non-profit to for-profit organizations experience a sharp increase in earnings, suggesting monetary motives. In contrast, those moving in the opposite direction experience a drop in earnings, primarily among employees who face difficulties finding new jobs, indicating re-employment motives in joining non-profit establishments. These variations in earnings are largely driven by industry transitions and movement along the establishment ladder, suggesting that ownership structure plays a limited role in explaining the observed changes in wages.</div>
