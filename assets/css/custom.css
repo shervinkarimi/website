@@ -306,6 +306,11 @@ strong {
 .page-author__home i { margin-right: 7px; font-size: 14px; }
 @media (max-width: 700px) { .archive .page__title { font-size: 36px; } }
 
+/* Place réservée sous le bandeau fixe, égale à sa hauteur. Le script du thème ne la règle
+   qu'au premier chargement : sans cette ligne, l'espace grandit en changeant d'onglet. */
+body { padding-top: 65px !important; }
+@media (max-width: 600px) { body { padding-top: 54px !important; } }
+
 /* ===== Téléphones : toutes les pages sur une ligne, sans menu déroulant ===== */
 .phone-nav { display: none; }
 @media (max-width: 600px) {
@@ -313,7 +318,7 @@ strong {
   .greedy-nav { display: none; }
   .phone-nav { display: block; }
   .phone-nav ul { display: flex; justify-content: space-between; }
-  .phone-nav .masthead__menu-item a { padding: 12px 0 11px; border-bottom: 3px solid transparent; font-size: 16px; line-height: 1.5; white-space: nowrap; }
+  .phone-nav .masthead__menu-item a { padding: 12px 0 11px; border-bottom: 3px solid transparent; font-size: 16px; line-height: 24px; white-space: nowrap; }
   /* Couleurs fixes : sur un écran tactile, le survol reste « collé » à l'onglet touché */
   .phone-nav .masthead__menu-item a,
   .phone-nav .masthead__menu-item a:hover { color: #494e52 !important; }
