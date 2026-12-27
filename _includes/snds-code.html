@@ -1,12 +1,12 @@
 {% comment %}
   One extraction code, read live from GitHub by the script in snds-tabs.html:
   a new version pushed there shows up here without touching this site.
-  Parameters: path (file in the snds_extraction repository), about, table, language, output.
+  Parameters: path (file in the snds_extraction repository), objective, table, language, output.
 {% endcomment %}
 {% assign repo = "shervinkarimi/snds_extraction" %}
 {% assign file = include.path | split: "/" | last %}
 {% capture github %}https://github.com/{{ repo }}/blob/main/{{ include.path }}{% endcapture %}
-<div class="snds-about"><p>{{ include.about }}</p></div>
+<div class="snds-about"><p><strong>Objective:</strong> {{ include.objective }}</p></div>
 <div class="snds-bar">
   <p class="snds-file"><span><i class="fas fa-file-code" aria-hidden="true"></i> File</span><strong>{{ file }}</strong></p>
   <dl>
