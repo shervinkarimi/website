@@ -86,6 +86,14 @@ author_profile: true
 <h2 class="sec-tab"><span>Education</span></h2>
 
 <div class="cv-entry">
+  <span class="cv-year">2026</span>
+  <div>
+    <div class="cv-title">Qualification for the position of Associate Professor</div>
+    <div class="cv-institution">French National Council of Universities (CNU) · Section 05: Economics</div>
+  </div>
+</div>
+
+<div class="cv-entry">
   <span class="cv-year">2021–2025</span>
   <div>
     <div class="cv-title">Ph.D. in Economics</div>
