@@ -35,7 +35,9 @@
       t.tabIndex = on ? 0 : -1;
       document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
     });
-    tab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    /* Bring the tab into view sideways only, so that the page does not move */
+    var bar = tab.parentNode, edge = bar.getBoundingClientRect(), at = tab.getBoundingClientRect();
+    bar.scrollLeft += Math.min(at.left - edge.left, 0) + Math.max(at.right - edge.right, 0);
   }
 
   tabs.forEach(function (tab, i) {
