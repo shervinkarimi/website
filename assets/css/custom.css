@@ -294,6 +294,9 @@ strong {
 .paper-dormant { --ref: #b5aca7; }
 .paper-entry::before { content: ""; position: absolute; top: 4px; left: 0; width: 20px; height: 26px; border-radius: 2px; background: linear-gradient(#fff, #fff) 4px 12px / 12px 2px no-repeat, linear-gradient(#fff, #fff) 4px 17px / 8px 2px no-repeat, var(--ref); clip-path: polygon(0 0, 65% 0, 100% 27%, 100% 100%, 0 100%); }
 .paper-abstract { margin: -0.9em 0 1.8em 36px; }
+/* Trait à gauche du résumé : la couleur de la section */
+.paper-wip + .paper-abstract { border-left-color: #6b5f5a; }
+.paper-dormant + .paper-abstract { border-left-color: #b5aca7; }
 
 /* ===== Toutes les pages : pas de colonne de profil, contenu centré ===== */
 .sans-profil .sidebar { display: none; }
