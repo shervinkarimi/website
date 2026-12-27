@@ -33,8 +33,10 @@ Slides from the courses, by programme.
 <div class="ref-group">
   <div>
   <h3>Health economics</h3>
-  <p>Two handbooks that survey the main questions of the field, chapter by chapter.</p>
+  <p>Two handbooks that survey the main questions of the field, and two books in French.</p>
   <ul>
+    <li lang="fr"><strong><a href="https://www.presses.ehesp.fr/produit/glossaire-deconomie-de-la-sante-40-notions-pour-penser-la-regulation-et-le-financement-des-etablissements-de-sante/" target="_blank">Glossaire d’économie de la santé</a> <small class="ref-type" lang="en">Book</small></strong><span>N. Sirven · Presses de l’EHESP, 2026</span></li>
+    <li lang="fr"><strong>Introduction à l’économie de la santé <small class="ref-type" lang="en">Book</small></strong><span>N. Sirven · Cahiers d’économie de la santé, n°&nbsp;1, 2026</span></li>
     <li><strong><a href="https://shop.elsevier.com/books/handbook-of-health-economics/pauly/978-0-444-53592-4" target="_blank">Handbook of Health Economics, vol.&nbsp;2</a> <small class="ref-type" lang="en">Book</small></strong><span>M. V. Pauly, T. G. McGuire, P. P. Barros (eds.) · Elsevier, 2011</span></li>
     <li><strong><a href="https://ideas.repec.org/b/oxp/obooks/9780199238828.html" target="_blank">The Oxford Handbook of Health Economics</a> <small class="ref-type" lang="en">Book</small></strong><span>S. Glied, P. C. Smith (eds.) · Oxford University Press, 2011</span></li>
   </ul>
@@ -43,20 +45,11 @@ Slides from the courses, by programme.
 <div class="ref-group">
   <div>
   <h3>Causal inference</h3>
-  <p>From causal graphs to synthetic control, with a book and training workshops.</p>
+  <p>From regression to causal graphs and synthetic control, with two books and training workshops.</p>
   <ul>
     <li><strong><a href="https://mixtape.scunning.com" target="_blank">Causal Inference: The Remix</a> <small class="ref-type" lang="en">Book</small></strong><span>S. Cunningham · Yale University Press, 2026 (2nd ed. of <em>The Mixtape</em>, 2021)</span></li>
+    <li><strong><a href="https://press.princeton.edu/books/paperback/9780691120355/mostly-harmless-econometrics" target="_blank">Mostly Harmless Econometrics</a> <small class="ref-type" lang="en">Book</small></strong><span>J. D. Angrist, J.-S. Pischke · Princeton University Press, 2009</span></li>
     <li class="ref-training"><strong><a href="https://www.mixtapesessions.io" target="_blank">Mixtape Sessions</a> <small class="ref-type" lang="en">Training</small></strong><span>Founded by S. Cunningham · Online workshops, with slides and code</span></li>
-  </ul>
-  </div>
-</div>
-<div class="ref-group">
-  <div>
-  <h3>In French</h3>
-  <p>A glossary of 40 notions and an introduction to health economics.</p>
-  <ul>
-    <li lang="fr"><strong><a href="https://www.presses.ehesp.fr/produit/glossaire-deconomie-de-la-sante-40-notions-pour-penser-la-regulation-et-le-financement-des-etablissements-de-sante/" target="_blank">Glossaire d’économie de la santé</a> <small class="ref-type" lang="en">Book</small></strong><span>N. Sirven · Presses de l’EHESP, 2026</span></li>
-    <li lang="fr"><strong>Introduction à l’économie de la santé <small class="ref-type" lang="en">Book</small></strong><span>N. Sirven · Cahiers d’économie de la santé, n°&nbsp;1, 2026</span></li>
   </ul>
   </div>
 </div>
