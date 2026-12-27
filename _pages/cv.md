@@ -70,7 +70,7 @@ You can find my full CV <a href="{{ site.baseurl }}/files/CV.pdf" target="_blank
 </div>
 
 <div class="cv-entry">
-  <span class="cv-year">2013–2016</span>
+  <span class="cv-year">2014–2016</span>
   <div>
     <div class="cv-title">Revenue Management Analyst</div>
     <div class="cv-institution">Corsair <span style="font-weight:400">· Airline · Paris</span></div>

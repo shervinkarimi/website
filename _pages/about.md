@@ -34,7 +34,7 @@ redirect_from:
 <ul class="home-path">
   <li><strong>Post-doctoral researcher</strong> <span class="home-years">2025–present</span><br><a href="https://www.ehesp.fr/" target="_blank">French School of Public Health (EHESP)</a></li>
   <li><strong>PhD in Economics</strong> <span class="home-years">2021–2025</span><br><a href="https://crem.univ-rennes.fr/en" target="_blank">University of Rennes (CREM)</a></li>
-  <li><strong>Analyst and revenue manager</strong> <span class="home-years">2013–2021</span><br>Air transport industry (airline, consulting, aircraft manufacturer)</li>
+  <li><strong>Analyst and revenue manager</strong> <span class="home-years">2014–2021</span><br>Air transport industry (airline, consulting, aircraft manufacturer)</li>
   <li><strong>MSc in Economics of Markets and Organizations</strong> <span class="home-years">2012–2013</span><br><a href="https://www.tse-fr.eu/?lang=en" target="_blank">Toulouse School of Economics (TSE)</a></li>
   <li><strong>MSc in Air Transport Engineering</strong> <span class="home-years">2010–2013</span><br><a href="https://www.enac.fr/en" target="_blank">French School of Civil Aviation (ENAC)</a></li>
 </ul>
